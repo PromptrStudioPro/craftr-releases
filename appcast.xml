@@ -3,8 +3,30 @@
     <channel>
         <title>Promptr Studio Pro</title>
         <item>
+            <title>6.11.1</title>
+            <pubDate>Sun, 20 Dec 2026 12:31:11 +0000</pubDate>
+            <sparkle:version>2884</sparkle:version>
+            <sparkle:shortVersionString>6.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.11.1</h2>
+<p style="font:600 13px -apple-system;margin:0 0 4px">Improved</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>Paul</b> now runs on GPT-6.3 Astra.</li>
+<li>When a reference image or video is flagged as a real person, it is now registered as a face reference automatically and the job is resent, without a confirmation step.</li>
+</ul>
+]]></description>
+            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11.1-2884.zip" length="208825480" type="application/octet-stream" sparkle:edSignature="5NNQm4sabgcnG6+EOcT0tEBjuIzd7UqlWDF+CaP60QabJThKUFHqP8d6pqk9OngLzSQ06gJPJ2yKHa9Tpn0hDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2877.delta" sparkle:deltaFrom="2877" length="5659722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w+5m1cZTlvchk/+3pndbCm8FlW9qAnGnzZXHPFvxrc+UFBDNPwEgY2bSrLQpszq/B5F+n6SzIX8dlQ4LUT1yCw=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2861.delta" sparkle:deltaFrom="2861" length="10273930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WJS5i6C1ur8C8oq/ihTWlc2z3hLnSj0DQKvi1H7yS7yxObI+D1l0b8v9mVoR7EAb+wAUJU8cXVrf2i8c5IQDDw=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2856.delta" sparkle:deltaFrom="2856" length="10950350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ALjblSI28nUa8KEK80bEt7hcdPUhWjE44aDCuDbzcNPLpMGPkkGr/Na0vG3+z5o4wx0EQdUCPd5NbpFolhzYCw=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2842.delta" sparkle:deltaFrom="2842" length="13270310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XD4cN+AiWQuMhHecTw31hF2YGSX/LcMI13OfD1VurUj3Diuypj8RLxd294cKkcfWjGvZOZtaWdYGxbXXfpknCg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2839.delta" sparkle:deltaFrom="2839" length="13574810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yT2Rvs2APS/A9bVRkW6endNJ2/kLk3HfjUe9FkQT61pm4hW6z/6OqjB2PnCXoUtD8KONxFxtxfMOmcVgahXGDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>6.11</title>
-            <pubDate>Sat, 19 Dec 2026 08:49:48 +0000</pubDate>
+            <pubDate>Sun, 20 Dec 2026 12:31:07 +0000</pubDate>
             <sparkle:version>2877</sparkle:version>
             <sparkle:shortVersionString>6.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -24,17 +46,10 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11-2877.zip" length="208825786" type="application/octet-stream" sparkle:edSignature="vZqnwnMZSVS+GJJlq79pEGRtCege91ItmOoBPPHjO334bUZm+ExjPe+CKSL9zEXipDkemv11HGbslVtl2Vt1CA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2861.delta" sparkle:deltaFrom="2861" length="10142454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ep2GnVFownKbsTtKjXTJisyN0apyzYU8LvUf6pnIzP0Vc8k6MFP1U57RpnqR2sl3TRp8VL5RuyxfsIAX0P+hAw=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2856.delta" sparkle:deltaFrom="2856" length="10840378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vFyvsMK4X9lw3uvn47eZDNvoHozH7keK7X5McoNALY7TogIEih5/a4JVsa5YhPrRQvpnumtYYVulfpb41OHuAg=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2842.delta" sparkle:deltaFrom="2842" length="13238914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="arzd9/LHrKNVdFjB3kDivxS+Rk83g06GFcUgorampQRNxB+DV9zf4WpId6RpW0qoEN5dmrU9GeS1786WyV/+Bg=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2839.delta" sparkle:deltaFrom="2839" length="13596314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dIMPCcDyGgky5+2VBMPa7AsUZnFfrB3dawj5kcmELonrJMswO+Eqw9XQVnK7pEZEojtvPJMHxQfHMkulgUBtBg=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2006.delta" sparkle:deltaFrom="2006" length="32408254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VHNto66Y1qmjg6ta4nFav4hGcN9lRS2q5ImwpZxP1BQqcpyRaYtc9jAo/ZUxozfC7lwMrMBvnBnp6PXy6D+WBA=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>6.10.1</title>
-            <pubDate>Sat, 19 Dec 2026 08:49:46 +0000</pubDate>
+            <pubDate>Sun, 20 Dec 2026 12:31:03 +0000</pubDate>
             <sparkle:version>2861</sparkle:version>
             <sparkle:shortVersionString>6.10.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -49,31 +64,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.10.1-2861.zip" length="208479798" type="application/octet-stream" sparkle:edSignature="wZr7dTtPYRFelhG4ubNwKvF8/81nH2Oafpz9ZUEpAgxS9lJM1hfDvdP3zzJ9iNf1KcbEHk09gEca8qUM1Vn8Bw=="/>
-        </item>
-        <item>
-            <title>6.10</title>
-            <pubDate>Sat, 19 Dec 2026 08:49:42 +0000</pubDate>
-            <sparkle:version>2856</sparkle:version>
-            <sparkle:shortVersionString>6.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.10</h2>
-<p style="font:600 13px -apple-system;margin:0 0 4px">New</p>
-<ul style="font:13px -apple-system;margin:0;padding-left:18px">
-<li><b>Nano Banana 3.</b> Google's newest image model, from 1K up to 8K, with transparent backgrounds and up to 14 references in Nano Banana 3 Edit.</li>
-<li><b>Edit frame.</b> Click any object in an image to recolor, move, remove or rewrite it. Queue up to five changes and render them in one go, then compare before and after.</li>
-<li><b>Layers.</b> Split any image into 3 to 6 clean layers, reorder them and export each one.</li>
-<li><b>SVG with layers.</b> Turn an image into an editable SVG. View, hide and export every layer, including live text.</li>
-<li><b>Cut out objects.</b> Name what you want and get it back as a transparent PNG.</li>
-<li><b>Upsample.</b> Upscale any image to 2K, 4K or 8K with Nano Banana 3.</li>
-</ul>
-<p style="font:600 13px -apple-system;margin:8px 0 4px">Improved</p>
-<ul style="font:13px -apple-system;margin:0;padding-left:18px">
-<li>All layer tools now live in one menu, and the Alpha button is more compact.</li>
-<li>Active gallery filters are clearly marked and can be cleared with one click. "All types" now shows everything again.</li>
-<li>Paul no longer repeats a failed job unchanged. He suggests a better way instead.</li>
-</ul>
-]]></description>
-            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.10-2856.zip" length="208374515" type="application/octet-stream" sparkle:edSignature="PhQZ6CZeGl/3oU8eg0lGc1tETdaNZ4rO7HQu3ET0TSjbcnGtBuH1XLOY7Z4WiEIJ86V+x2nGYbGEs6CMui2mCA=="/>
         </item>
     </channel>
 </rss>
