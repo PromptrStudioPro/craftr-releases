@@ -3,8 +3,28 @@
     <channel>
         <title>Promptr Studio Pro</title>
         <item>
+            <title>6.11.2</title>
+            <pubDate>Sat, 26 Dec 2026 20:55:09 +0000</pubDate>
+            <sparkle:version>2898</sparkle:version>
+            <sparkle:shortVersionString>6.11.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.11.2</h2>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li>Mini bug fixes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11.2-2898.zip" length="209371185" type="application/octet-stream" sparkle:edSignature="PFa//DZfqw3tzcgmiyoSEZhrlMEXh0ym91zKhBD9VRLHPOyNdV1T8694NsyHjeZL62HT6EYgtfBcLVZvTd3jCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2898-2884.delta" sparkle:deltaFrom="2884" length="11403530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PIuNJ4BdTP+KiBy44EHI/XYMgLx3m/jhhl+CVXPeR9b3RzguaToZ+LSDRR2+IXF5Vhp7KlrqfWxNiYNnKjefDg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2898-2877.delta" sparkle:deltaFrom="2877" length="11435742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bZmXB1HNAByRbyhVKOrQKS5EusZ4jlj9LeibTkWKDK/WsHcebJbxJLCqlivM6fSYXVFBgBBxPj1B8jIR1HQdDA=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2898-2861.delta" sparkle:deltaFrom="2861" length="12182882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kpK/gsp02X/n4kODYTwejv44IeqqQg+wVnQUYslCFAIlZKqKpF59bnxZtwpoiMd4SGlFDiHwW2gJwT+5WimeBA=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2898-2856.delta" sparkle:deltaFrom="2856" length="12643654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+EF13EKhrOTeda6mafY/3LeleFf1wDuoGpWZwvtR1kPEZe7IuqeBtfQftNWGPorC4U+5iJD5bmPhbVrM+GkiCQ=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2898-2842.delta" sparkle:deltaFrom="2842" length="14689042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EzHSY28jXXEszAcvk/AwLnzKB9x3fD4YdTdDbH1F+i65qwQzkmYHUgPfzPVfwIaqVQ4daTGGzhI2svxc+0YfAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>6.11.1</title>
-            <pubDate>Sun, 20 Dec 2026 12:31:11 +0000</pubDate>
+            <pubDate>Sat, 26 Dec 2026 20:55:05 +0000</pubDate>
             <sparkle:version>2884</sparkle:version>
             <sparkle:shortVersionString>6.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -16,17 +36,10 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11.1-2884.zip" length="208825480" type="application/octet-stream" sparkle:edSignature="5NNQm4sabgcnG6+EOcT0tEBjuIzd7UqlWDF+CaP60QabJThKUFHqP8d6pqk9OngLzSQ06gJPJ2yKHa9Tpn0hDQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2877.delta" sparkle:deltaFrom="2877" length="5659722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w+5m1cZTlvchk/+3pndbCm8FlW9qAnGnzZXHPFvxrc+UFBDNPwEgY2bSrLQpszq/B5F+n6SzIX8dlQ4LUT1yCw=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2861.delta" sparkle:deltaFrom="2861" length="10273930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WJS5i6C1ur8C8oq/ihTWlc2z3hLnSj0DQKvi1H7yS7yxObI+D1l0b8v9mVoR7EAb+wAUJU8cXVrf2i8c5IQDDw=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2856.delta" sparkle:deltaFrom="2856" length="10950350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ALjblSI28nUa8KEK80bEt7hcdPUhWjE44aDCuDbzcNPLpMGPkkGr/Na0vG3+z5o4wx0EQdUCPd5NbpFolhzYCw=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2842.delta" sparkle:deltaFrom="2842" length="13270310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XD4cN+AiWQuMhHecTw31hF2YGSX/LcMI13OfD1VurUj3Diuypj8RLxd294cKkcfWjGvZOZtaWdYGxbXXfpknCg=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2884-2839.delta" sparkle:deltaFrom="2839" length="13574810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yT2Rvs2APS/A9bVRkW6endNJ2/kLk3HfjUe9FkQT61pm4hW6z/6OqjB2PnCXoUtD8KONxFxtxfMOmcVgahXGDQ=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>6.11</title>
-            <pubDate>Sun, 20 Dec 2026 12:31:07 +0000</pubDate>
+            <pubDate>Sat, 26 Dec 2026 20:54:59 +0000</pubDate>
             <sparkle:version>2877</sparkle:version>
             <sparkle:shortVersionString>6.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -46,24 +59,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11-2877.zip" length="208825786" type="application/octet-stream" sparkle:edSignature="vZqnwnMZSVS+GJJlq79pEGRtCege91ItmOoBPPHjO334bUZm+ExjPe+CKSL9zEXipDkemv11HGbslVtl2Vt1CA=="/>
-        </item>
-        <item>
-            <title>6.10.1</title>
-            <pubDate>Sun, 20 Dec 2026 12:31:03 +0000</pubDate>
-            <sparkle:version>2861</sparkle:version>
-            <sparkle:shortVersionString>6.10.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.10.1</h2>
-<p style="font:600 13px -apple-system;margin:0 0 4px">Fixed</p>
-<ul style="font:13px -apple-system;margin:0;padding-left:18px">
-<li>Retry on an Edit frame card now repeats exactly the same edit.</li>
-<li>Retry on a smoothed video smooths the original again, free of charge.</li>
-<li>A second Smooth batch now waits for the first one instead of taking it over.</li>
-<li>Edit frame waits until the selected version has loaded before you can queue or send changes.</li>
-<li>Switching versions in Edit frame no longer repeats object detection.</li>
-</ul>
-]]></description>
-            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.10.1-2861.zip" length="208479798" type="application/octet-stream" sparkle:edSignature="wZr7dTtPYRFelhG4ubNwKvF8/81nH2Oafpz9ZUEpAgxS9lJM1hfDvdP3zzJ9iNf1KcbEHk09gEca8qUM1Vn8Bw=="/>
         </item>
     </channel>
 </rss>
